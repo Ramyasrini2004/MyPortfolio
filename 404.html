@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0;url=/" />
+  </head>
+  <body>
+    <script>
+      // Redirect to index.html with the correct route
+      var path = window.location.pathname;
+      var search = window.location.search;
+      var hash = window.location.hash;
+      window.location.replace("/MyPortfolio/" + "#" + path + search + hash);
+    </script>
+  </body>
+</html>
