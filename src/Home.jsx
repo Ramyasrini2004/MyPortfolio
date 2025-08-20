@@ -1,4 +1,5 @@
 import React from 'react'
+import myprofile from './assets/ProfessionalImage.jpg'
 
 import { useNavigate } from "react-router-dom";
 function Home() {
@@ -15,7 +16,7 @@ function Home() {
           <button onClick={()=>{navigate('/contact')}}>Contact</button>
         </div>
         <div className="home-profile">
-          <img src="src\assets\ProfessionalImage.jpg" alt="My Profile" />
+          <img src={myprofile} alt="My Profile" />
         </div>
       </div>
     </>

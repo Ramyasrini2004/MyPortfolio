@@ -7,7 +7,7 @@ function Navbar() {
 
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = "/Ramya_V_WebDeveloper_Resume.pdf"; // Ensure this is in public folder
+    link.href = `${import.meta.env.BASE_URL}Ramya_V_WebDeveloper_Resume.pdf`
     link.download = "Ramya_Resume.pdf";
     document.body.appendChild(link);
     link.click();

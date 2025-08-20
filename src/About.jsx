@@ -1,11 +1,12 @@
 import React from 'react'
+import myprofile from './assets/ProfessionalImage.jpg'
 
 function About() {
   return (
     <>
         <div className='about-container'>
             <div className="about-image">
-                <img src="src/assets/ProfessionalImage.jpg" alt="my profile" />
+                <img src={myprofile} alt="my profile" />
             </div>
             <div className="about-content">
                 <h2>A Bit about me</h2>
